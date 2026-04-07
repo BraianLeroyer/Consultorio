@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <!-- Configuración de conexión a la BD -->
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/consultorio</property>
+        <property name="hibernate.connection.username">postgres</property>
+        <property name="hibernate.connection.password"></property>
+
+        <!-- Dialecto para PostgreSQL -->
+        <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
+
+        <!-- Opciones adicionales -->
+        <property name="hibernate.show_sql">true</property> <!-- Muestra el SQL generado en consola -->
+        <property name="hibernate.format_sql">true</property> <!-- Formatea el SQL para mejor legibilidad -->
+        <property name="hibernate.hbm2ddl.auto">update</property> <!-- Valida el esquema de BD existente, no crea tablas nuevas -->
+
+        <!-- <mapping class="com.mycompany.consultorio.model.Paciente"/> -->
+        <mapping class="com.mycompany.consultorio.model.Usuario"/>        
+        <mapping class="com.mycompany.consultorio.model.Medico"/>
+        <mapping class="com.mycompany.consultorio.model.Fichada"/>
+        <mapping class="com.mycompany.consultorio.model.Turno"/>
+
+    </session-factory>
+</hibernate-configuration>

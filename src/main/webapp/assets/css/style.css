@@ -1,0 +1,52 @@
+
+        :root {
+            --primary: #3fbbc0;
+        }
+        .bg-primary-custom {
+            background-color: var(--primary) !important;
+        }
+        .text-primary-custom {
+            color: var(--primary) !important;
+        }
+        .btn-primary-custom {
+            background-color: var(--primary) !important;
+            border-color: var(--primary) !important;
+            color: #fff !important;
+        }
+        .btn-primary-custom:hover {
+            background-color: #349fa3 !important;
+            border-color: #349fa3 !important;
+        }
+        /* Sidebar Link custom hover and styling */
+        .sidebar-link {
+            color: #555555 !important;
+            position: relative;
+            padding: 15px 20px !important;
+            border-bottom: 1px solid #e9ecef;
+            transition: all 0.3s ease;
+            display: block;
+        }
+
+        .sidebar-link:hover, .sidebar-link.active {
+            color: var(--primary) !important;
+            background-color: transparent !important;
+        }
+
+        /* Thin animated directional underline on hover */
+        .sidebar-link::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary);
+            transform-origin: bottom right;
+            transition: transform 0.3s ease-out;
+        }
+
+        .sidebar-link:hover::after, .sidebar-link.active::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
