@@ -52,7 +52,7 @@ Medico:
 <img width="1360" height="768" alt="Captura de pantalla (29)" src="https://github.com/user-attachments/assets/09bd80a4-bfba-4dbd-908e-34ccd8b87a59" />
 <img width="1306" height="602" alt="Captura de pantalla (23)" src="https://github.com/user-attachments/assets/c2773917-73d0-43dc-977e-754a0ad02b93" />
 <img width="1188" height="501"<img width="1168" height="532" alt="Captura de pantalla (25)" src="https://github.com/user-attachments/assets/c02fe09d-0ca4-4ddc-8406-23e6131c8100" />
- alt="Captura de pantalla (24)" src="https://github.com/user-attachments/assets/88858c76-96d9-4888-af57-93d32b812862" />
+<img width= "1339" height="501" <img width="1168" height="532"  alt="Captura de pantalla (24)" src="https://github.com/user-attachments/assets/88858c76-96d9-4888-af57-93d32b812862" />
 
 ADMINISTRADOR:
 
